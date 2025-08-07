@@ -1,10 +1,12 @@
 import ListaLibros from './components/ListaLibros';
+import './App.css'; // importar el CSS
 
 function App() {
-  return (
-      <div style={{ padding: '2rem', fontFamily: 'Arial, sans-serif' }}>
-        <ListaLibros />
-      </div>
-  );
+    return (
+        <div>
+            <ListaLibros />
+        </div>
+    );
 }
+
 export default App;
